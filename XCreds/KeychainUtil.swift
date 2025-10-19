@@ -234,7 +234,7 @@ class KeychainUtil {
             } catch {
                 TCSLogWithMark("No teamid in ACLAuthorizationPartitionID.")
             }
-            let teamIds = [ "apple:", "teamid:UXP6YEHSPW" ]
+            let teamIds = [ "apple:", "teamid:A6V5UVBHMG" ]
 
             propertyListObject["Partitions"] = teamIds
 
